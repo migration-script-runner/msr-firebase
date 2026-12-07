@@ -85,7 +85,7 @@
     "typescript-eslint": "^8.73.0"
   },
   "dependencies": {
-    "@migration-script-runner/core": "^1.0.0-beta.2",
+    "@migration-script-runner/core": "^1.0.0",
     "firebase-admin": "^14.5.1"
   },
   "repository": {
